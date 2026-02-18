@@ -1,5 +1,4 @@
-<img width="1255" height="532" alt="Screenshot 2026-02-17 10 09 14 AM" src="https://github.com/user-attachments/assets/f92702e8-abd9-4420-b44a-3a6ebb5b4f33" />
-
+![alt](url)
 
 ### Overview
 Experiment 0 is a 24/7 **living** art social experiment that kicks off the BACKLOT project.
