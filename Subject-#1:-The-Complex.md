@@ -18,9 +18,10 @@ The Complex is a proposed creative + tech campus in Jamaica designed as a home b
 A core piece of the vision is building the country’s first proper film soundstage alongside studios, co‑working, and event space that can host both local and international productions.
 
 Key goals:
-- Give Caribbean creators access to world‑class production space without leaving the region.
-- Attract global teams (film, tech, Web3, AI) to build and collaborate in Jamaica.
-- Use the campus as a physical “backlot” for stories, experiments, and new IP tied into the BACKLOT onchain ecosystem.
+- Give Caribbean creators access to world‑class facilities, platforms, and opportunities.
+- Reduce the pressure to migrate abroad just to find proper infrastructure and career paths by building them in the Caribbean.
+- Attract global teams (film, tech, Web3, AI) to host hackathons, retreats, residencies, build and collaborate in Jamaica where visa requirements are often less restrictive than the US or parts of Europe for certain visitors.
+- Use the campus which will housse the country's first soundstages for film production as a physical “backlot” for stories, experiments, and new IP tied into the BACKLOT onchain ecosystem.
 
 ### Why Subject 1 matters to BACKLOT
 
@@ -37,4 +38,18 @@ BACKLOT was created to:
 - **Experiment 0:** Subject 1 volunteers as the first “living art” participant, live‑streaming her day‑to‑day life from Jamaica to bootstrap attention and community for BACKLOT
  **Experiment 1:** BACKLOT supports at least three concrete milestones for The Complex and documents the outcomes on‑chain, creating the first full “season” of the onchain reality docu‑series.
 
+### Links and references
 
+Use this section in the wiki as a hub for everything related to Subject 1 and The Complex:
+
+- Official site:
+- www.Thecomplexja.com
+
+- Socials:
+- `[Twitter / X](@TheComplexJA) x.com/thecomplexja 
+
+- `[Instagram](@TheComplexJA) https://www.instagram.com/thecomplexja`
+-
+- Press / features:
+- `[https://www.dancehallleague.com/news-/jamaica-set-to-get-its-first-modern-sound-stage-with-the-complex]`
+- `[https://our.today/jamaica-getting-first-multi-acre-creative-compound]`
