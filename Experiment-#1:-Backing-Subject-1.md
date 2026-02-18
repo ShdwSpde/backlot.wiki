@@ -32,4 +32,4 @@ Experiment 1 is also where $BACKLOT holders can start to act like producers:
 - They see the impact of each funded step, not just in narrative form but with on‑chain records.
 - After Subject #1, holders will help choose future subjects. Other ambitious founders and creatives whose ideas risk dying in a deck without a first mover.
 
-Over time Experiment 1 becomes the template: identify a “too big” idea, fund and film a few key milestones, and prove that community + crypto can change the trajectory of who gets built into reality. A chance to showcase crypto's power of doing good. 
+Over time Experiment 1 becomes the template: identify a “too big” idea, fund and film a few key milestones and prove that community + crypto can change the trajectory of who gets built into reality. A chance to showcase crypto's power of doing good. 
