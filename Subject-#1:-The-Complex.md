@@ -45,12 +45,11 @@ Use this section in the wiki as a hub for everything related to Subject 1 and Th
 - Official site:
 - www.Thecomplexja.com
 
-- Socials:
--[Twitter]
-(@TheComplexJA) 
-https://www.x.com/thecomplexja 
+- X / Twitter: `[The Complex](https://x.com/thecomplexja)`
+- X / Twitter: `[Subject 1 on X](https://x.com/bougiebratprod)`
+- Instagram: `[Subject 1 on Instagram](https://instagram.com/thebougiebrat)`
+- LinkedIn: `[Founder LinkedIn](https://www.linkedin.com/in/kimberly-rhoden)`
 
-- `[Instagram](@TheComplexJA) https://www.instagram.com/thecomplexja`
 -
 - Press / features:
 - `https://www.dancehallleague.com/news-/jamaica-set-to-get-its-first-modern-sound-stage-with-the-complex`
