@@ -1,17 +1,17 @@
 Welcome to the BACKLOT wiki!
 
-### ****What is $BACKLOT?****
+### What is $BACKLOT?
 
 BACKLOT is an on‑chain reality docu‑series and social experiment that uses a token ($BACKLOT) to support ambitious founders and creatives.
 The project mixes 24/7 livestreaming, milestone‑based funding and on‑chain documentation so the community can literally watch ideas get built in public.
 
-### ****Core Idea****
+### Core Idea
 
 - Use a meme‑coin style token to back real founders and creative projects, not just speculation or praise.
 - Turn each founder’s journey into a season of a reality‑style docu‑series, streamed and logged on‑chain.
 - Let the community ($BACKLOT holders) help pick which projects to support and which milestones to fund next.
 
-### ****Experiments Overview****
+### Experiments Overview
 
 BACKLOT is organized into numbered **Experiments**, each testing a different way to fund and document builders.
 
