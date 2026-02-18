@@ -46,11 +46,12 @@ Use this section in the wiki as a hub for everything related to Subject 1 and Th
 - www.Thecomplexja.com
 
 - Socials:
-- `[Twitter]
-(@TheComplexJA) x.com/thecomplexja 
+-[Twitter]
+(@TheComplexJA) 
+https://www.x.com/thecomplexja 
 
 - `[Instagram](@TheComplexJA) https://www.instagram.com/thecomplexja`
 -
 - Press / features:
-- `[https://www.dancehallleague.com/news-/jamaica-set-to-get-its-first-modern-sound-stage-with-the-complex]`
-- `[https://our.today/jamaica-getting-first-multi-acre-creative-compound]`
+- `https://www.dancehallleague.com/news-/jamaica-set-to-get-its-first-modern-sound-stage-with-the-complex`
+- `https://our.today/jamaica-getting-first-multi-acre-creative-compound`
