@@ -47,6 +47,7 @@ Use this section in the wiki as a hub for everything related to Subject 1 and Th
 
 - X / Twitter: `[The Complex](https://x.com/thecomplexja)`
 - X / Twitter: `[Subject 1 on X](https://x.com/bougiebratprod)`
+- Instagram: `[The Complex on Instagram](https://instagram.com/thebougiebrat)`
 - Instagram: `[Subject 1 on Instagram](https://instagram.com/thebougiebrat)`
 - LinkedIn: `[Founder LinkedIn](https://www.linkedin.com/in/kimberly-rhoden)`
 
