@@ -1,7 +1,7 @@
 ### Overview
 
 Experiment 1 takes BACKLOT from “watching” to **backing**.
-Here, the project focuses on supporting Subject #1 (the dev who inspired BACKLOT) through real, concrete milestones on her path to building The Complex in Jamaica.
+Here the project focuses on supporting Subject #1 (the dev who inspired BACKLOT) through real, concrete milestones on her path to building The Complex in Jamaica.
 
 ### Origin and inspiration
 
@@ -18,7 +18,8 @@ BACKLOT exists to stop stories like hers from quietly dying in a deck.
 In Experiment 1, BACKLOT:
 
 - Treats Subject #1 (The Complex founder) as the first full “season” of the onchain docu‑series.
-- Commits to supporting at least **three meaningful milestones** that move The Complex closer to reality (for example: helping her throw her first MVP event, key design or planning work, operational equipment, helping secure a temporary workspace or program pilot, etc). We can start with #1: Small, #2: Medium, 3: Large Milestone to support.
+- Commits to supporting at least **three meaningful milestones** that move The Complex closer to reality (for example: helping her throw her first MVP event, key design or planning work, operational equipment, helping secure a temporary workspace or program pilot, etc). 
+We can start with #1: a Small, #2: a Medium & 3: a Large Milestone to support.
 - Documents the milestones and their outcomes in public with receipts and story captured on‑chain.
 
 The idea is to show, step by step, what happens when a community decides not just to *watch* a big idea, but to help it cross crucial thresholds.
