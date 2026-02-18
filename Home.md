@@ -19,4 +19,10 @@ BACKLOT is organized into numbered **Experiments**, each testing a different way
 - Experiment #1 – Milestone Funding for Multiple Founders + Documenting it on chain Reality Series Style
 
 
+### Official Links
+- Token Link: `[BACKLOT Pump.fun Token Link](https://pump.fun/coin/DSL6XbjPfhXjD9YYhzxo5Dv2VRt7VSeXRkTefEu5pump)`
+- Twitter(x): `[BACKLOT on Twitter](https://x.com/Backlot876)`
+- Link Tree: `(https:// t.co/GQV99viVRJ)`
+
+
 
