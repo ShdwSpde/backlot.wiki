@@ -2,7 +2,7 @@ Welcome to the BACKLOT wiki!
 
 ## ### ### ****What is $BACKLOT?****
 
-BACKLOT is an on‑chain reality docu‑series and social experiment that uses a token to support ambitious founders and creatives.
+BACKLOT is an on‑chain reality docu‑series and social experiment that uses a token ($BACKLOT) to support ambitious founders and creatives.
 The project mixes 24/7 livestreaming, milestone‑based funding and on‑chain documentation so the community can literally watch ideas get built in public.
 
 ### ### ****Core Idea****
