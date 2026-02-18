@@ -14,7 +14,7 @@ She is a Jamaican music producer and creative builder working to create long‑t
 
 ### What is The Complex?
 
-The Complex is a proposed creative + tech campus in Jamaica designed as a home base for filmmakers, founders, and AI/Web3 teams.
+The Complex is a proposed creative + tech campus in Jamaica designed as a home base for filmmakers, founders, creatives and AI/Web3 teams.
 A core piece of the vision is building the country’s first proper film soundstage alongside studios, co‑working, and event space that can host both local and international productions.
 
 Key goals:
