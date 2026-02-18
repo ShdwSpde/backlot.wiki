@@ -50,7 +50,7 @@ Use this section in the wiki as a hub for everything related to Subject 1 and Th
 - Instagram: `[Subject 1 on Instagram](https://instagram.com/thebougiebrat)`
 - LinkedIn: `[Founder LinkedIn](https://www.linkedin.com/in/kimberly-rhoden)`
 
--
+
 - Press / features:
 - `https://www.dancehallleague.com/news-/jamaica-set-to-get-its-first-modern-sound-stage-with-the-complex`
 - `https://our.today/jamaica-getting-first-multi-acre-creative-compound`
