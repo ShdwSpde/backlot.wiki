@@ -20,9 +20,9 @@ BACKLOT is organized into numbered **Experiments**, each testing a different way
 
 
 ### Official Links
-- Token Link: `[BACKLOT Pump.fun Token Link](https://pump.fun/coin/DSL6XbjPfhXjD9YYhzxo5Dv2VRt7VSeXRkTefEu5pump)`
-- Twitter(x): `[BACKLOT on Twitter](https://x.com/Backlot876)`
-- Link Tree: `(https:// t.co/GQV99viVRJ)`
+- $BACKLOT Token Link: `(https://pump.fun/coin/DSL6XbjPfhXjD9YYhzxo5Dv2VRt7VSeXRkTefEu5pump)`
+- BACKLOT Twitter(x): `(https://x.com/Backlot876)`
+- LinkTree: `(https://www.t.co/GQV99viVRJ)`
 
 
 
