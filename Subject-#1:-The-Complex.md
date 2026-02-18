@@ -46,7 +46,7 @@ Use this section in the wiki as a hub for everything related to Subject 1 and Th
 - www.Thecomplexja.com
 
 - Socials:
-- `[Twitter / X]
+- `[Twitter]
 (@TheComplexJA) x.com/thecomplexja 
 
 - `[Instagram](@TheComplexJA) https://www.instagram.com/thecomplexja`
