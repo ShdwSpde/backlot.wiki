@@ -44,7 +44,7 @@ BACKLOT was created to:
 Use this section in the wiki as a hub for everything related to Subject 1 and The Complex:
 
 - Official site:
-- www.Thecomplexja.com
+www.Thecomplexja.com
 
 - X / Twitter: `[The Complex](https://x.com/thecomplexja)`
 - X / Twitter: `[Subject 1 on X](https://x.com/bougiebratprod)`
