@@ -36,7 +36,8 @@ BACKLOT was created to:
 ### Role in Experiments 0 and 1
 
 - **Experiment 0:** Subject 1 volunteers as the first “living art” participant, live‑streaming her day‑to‑day life from Jamaica to bootstrap attention and community for BACKLOT
- **Experiment 1:** BACKLOT supports at least three concrete milestones for The Complex and documents the outcomes on‑chain, creating the first full “season” of the onchain reality docu‑series.
+
+- **Experiment 1:** BACKLOT supports at least three concrete milestones for The Complex and documents the outcomes on‑chain, creating the first chapter of “season 1” of the onchain reality docu‑series.
 
 ### Links and references
 
