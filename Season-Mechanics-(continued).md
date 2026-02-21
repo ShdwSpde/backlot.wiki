@@ -18,3 +18,16 @@
 - On Screen episode credits, Invites or priority access to IRL events and screenings.
 - Digital “artifacts” from the season (art, posters, tracks, props, collectibles) that acknowledge their role in the story.
 - These unlocks are meant to feel like being “written into” the Backlot universe, not just getting generic rewards.
+
+## Experimental Game Mechanics
+
+### Confessional Boosts
+
+- Viewers can reward especially raw or insightful “confessional” segments where founders talk honestly about fear, doubt, or big decisions.
+- Over a given period, top-rated confessionals can earn the founder: a gift/ reward, small bonus for a micro-experiment or unlock extra features / a special drop for holders.
+
+### Lore Cards & Recap Quests
+
+- After each episode, the team can release a short “lore card” (text + visual) that captures a key decision, turning point, or dramatic moment.
+- Viewers who correctly answer a few recap questions about that episode can mint or claim the lore card.
+- Collecting a full set of lore cards for a season can unlock perks such as IRL event access, special credits placement, or other recognition tied to that season’s story.
