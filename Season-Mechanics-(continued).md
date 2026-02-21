@@ -1,9 +1,8 @@
 ## Additional Game Mechanics
 
-### 1. Season Pass & Quests
+### 1. Quests & Badges
 
-- Viewers can opt into a Season Pass for each season.
-- Completing simple quests (watching episodes, joining streams, answering recap questions, sharing clips, etc.) earns non-transferable badges.
+- Viewers can complete simple quests (watching episodes, joining streams, answering recap questions, sharing clips, etc.) earns non-transferable badges.
 - Badges periodically earn small amounts of $BACKLOT that can be used for lower-stakes actions like polls, side quests and other interactive features in the program.
 
 ### 2. Prediction Moments
@@ -15,6 +14,6 @@
 ### 3. IRL & Artifact Unlocks
 
 - Certain levels of participation (holding through a full season, voting in every Intervention, completing all Season Pass quests, etc.) can unlock:
-- Invites or priority access to IRL events and screenings.
+- On Screen episode credits, Invites or priority access to IRL events and screenings.
 - Digital “artifacts” from the season (art, posters, tracks, props, collectibles) that acknowledge their role in the story.
 - These unlocks are meant to feel like being “written into” the Backlot universe, not just getting generic rewards.
