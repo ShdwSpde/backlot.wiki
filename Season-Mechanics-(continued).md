@@ -3,7 +3,8 @@
 ### 1. Quests & Badges
 
 - Viewers can complete simple quests (watching episodes, joining streams, answering recap questions, sharing clips, etc.) earns non-transferable badges.
-- Badges periodically earn small amounts of $BACKLOT that can be used for lower-stakes actions like polls, side quests and other interactive features in the program.
+- Completing quests earns non-transferable badges that track participation and engagement.
+- Badges periodically earn small amounts of $BACKLOT that can be used for lower-stakes actions like polls, side quests, and other interactive features in the program.
 
 ### 2. Prediction Moments
 
