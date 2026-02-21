@@ -1,6 +1,6 @@
 # Backlot: Season Mechanics
 
-Backlot is an onchain TV show where founders build in public, and the community helps shape the story without taking away founder autonomy.
+Backlot is an onchain TV show where founders build in public and the community helps shape the story without taking away founder autonomy.
 
 ## Season Arc
 
@@ -62,22 +62,22 @@ Proposals must include:
 
 ## Ways to Participate
 
-- Watch: Follow episodes, live streams, and highlight clips to track founder progress and Community Interventions.
+- **Watch**: Follow episodes, live streams, and highlight clips to track founder progress and Community Interventions.
 
-- Hold: Hold BACKLOT to access governance features, participation rights, or season-specific perks (design subject to change as the project evolves).
+- **Hold**: Hold BACKLOT to access governance features, participation rights, or season-specific perks (design subject to change as the project evolves).
 
-- Propose: Submit ideas during Community Intervention windows if you meet the eligibility criteria.
+- **Propose**: Submit ideas during Community Intervention windows if you meet the eligibility criteria.
 - Help steer founders toward opportunities, partnerships, or strategies they might not see from the inside.
 
-- Vote: Signal which proposals you think create the most interesting or impactful path forward.
+- **Vote**: Signal which proposals you think create the most interesting or impactful path forward.
 - Use voting power to influence when extra capital is unlocked and under what conditions.
 
-- Build: Contribute tools, art, music, narrative assets, or integrations that can appear in the show or the platform.
-- Help design future mechanics, new Intervention formats, or additional ways for the community to plug in.
+- **Build**: Contribute tools, art, music, narrative assets or integrations that can appear in the show or the platform.
+- Help design future mechanics, new Intervention formats or additional ways for the community to plug in.
 
 ## Design Principles
 
 - Founder-first: The show amplifies founders; governance is designed to support, not control, them.
-- Transparent by default: Funding, votes, and key decisions are as observable as possible.
+- Transparent by default: Funding, votes and key decisions are as observable as possible.
 - Limited, meaningful governance: A few high-impact moments beat constant noise and micromanagement.
-- Story-driven: Mechanics exist to create real stakes, real tradeoffs, and real receipts that make for a compelling arc.
+- Story-driven: Mechanics exist to create real stakes, real tradeoffs and real receipts that make for a compelling arc.
