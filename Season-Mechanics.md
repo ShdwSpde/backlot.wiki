@@ -38,9 +38,9 @@ Proposals must include:
 
 ### Voting
 
-- After proposals are collected, the community votes to select a single winning proposal for that Intervention.
+- After proposals are collected the community votes to select a single winning proposal for that Intervention.
 - Voting weight and eligibility can be tied to BACKLOT holdings, reputation, or a hybrid model, depending on how governance evolves.
-- Voting happens onchain where possible, so tallies and outcomes remain transparent.
+- Voting happens on-chain where possible so tallies and outcomes remain transparent.
 
 ### Incentivized Alignment
 
@@ -52,13 +52,13 @@ Proposals must include:
 
 - Founders always retain final say over their direction.
 - Community votes create incentives and narrative pressure, not hard obligations.
-- The tension between “founder instinct” and “community meta” is part of the show: sometimes the founder listens, sometimes they don’t, and both outcomes are valid.
+- The tension between “founder instinct” and “community meta” is part of the show: sometimes the founder listens, sometimes they don’t and both outcomes are valid.
 
 ### On-Chain + On-Cam
 
 - Funding tranches, Intervention windows, proposals, and votes are recorded onchain where possible.
 - The show documents what the community proposed, what the founder decided, and what happened next, so viewers can see real cause-and-effect.
-- Over time, this creates a public record of calls the community got right, calls the founder got right, and where they aligned.
+- Over time this creates a public record of calls the community got right, calls the founder got right and where they aligned.
 
 ## Ways to Participate
 
