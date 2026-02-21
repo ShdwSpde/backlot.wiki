@@ -13,7 +13,7 @@
 - Basic on-chain voting for missions, daily choices, and experiment decisions
 
 ## Phase 2 – New Subjects & Formats
-- Cast and fund Subjects #2 and #3 across the Caribbean
+- Cast and fund Subjects #2 and #3 + expand future seasons across the Caribbean
 - Introduce new experiment formats (founders, artists, builders, community missions)
 - Expand streaming schedule across Pump.fun, Twitch, and YouTube
 - Better UX for non-crypto natives (onboarding guides, wallet helpers, explainer content)
