@@ -28,7 +28,7 @@ Backlot is an onchain TV show where founders build in public, and the community 
 
 ### Proposals
 
-- During an Intervention window eligible community members can submit concise proposals that suggest a specific directional move.
+During an Intervention window eligible community members can submit concise proposals that suggest a specific directional move.
 
 Proposals must include:
 - A short description of the suggested move.
