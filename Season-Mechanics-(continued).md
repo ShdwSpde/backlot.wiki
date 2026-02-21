@@ -1,0 +1,20 @@
+## Additional Game Mechanics
+
+### 1. Season Pass & Quests
+
+- Viewers can opt into a Season Pass for each season.
+- Completing simple quests (watching episodes, joining streams, answering recap questions, sharing clips, etc.) earns non-transferable badges.
+- Badges periodically earn small amounts of $BACKLOT that can be used for lower-stakes actions like polls, side quests and other interactive features in the program.
+
+### 2. Prediction Moments
+
+- Before big milestones or Community Interventions, the show opens onchain or offchain prediction windows (e.g. “Will Founder X hit Milestone Y by Episode Z?”).
+- Participants who predict correctly can earn a small amount of $BACKLOT, plus potential social recognition (leaderboards, shoutouts, etc.).
+- These prediction moments add stakes and let the community test how well they understand the founder and the journey.
+
+### 3. IRL & Artifact Unlocks
+
+- Certain levels of participation (holding through a full season, voting in every Intervention, completing all Season Pass quests, etc.) can unlock:
+- Invites or priority access to IRL events and screenings.
+- Digital “artifacts” from the season (art, posters, tracks, props, collectibles) that acknowledge their role in the story.
+- These unlocks are meant to feel like being “written into” the Backlot universe, not just getting generic rewards.
