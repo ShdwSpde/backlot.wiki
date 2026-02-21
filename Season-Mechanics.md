@@ -5,7 +5,7 @@ Backlot is an onchain TV show where founders build in public, and the community 
 ## Season Arc
 
 - Each season follows 1–3 founders as they build a real product or project over a fixed time period.
-- Before each season, there is an open submission period where builders with **strong** ideas or active projects can apply to be featured.
+- Before each season, there is an open submission period where creatives, founders & builders with **strong** ideas or active projects can apply to be featured.
 - Submissions are shortlisted by the team (fit, feasibility, story potential), then the community votes to select which founders become the subjects of that season.
 - Selected founders start with a clear goal, an initial onchain grant, and a defined runway.
 - Every founder commits to a milestone ladder for the season:
