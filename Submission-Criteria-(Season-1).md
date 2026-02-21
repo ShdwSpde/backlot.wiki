@@ -38,8 +38,8 @@ We’re specifically looking for:
 ## Season Geography
 
 - Season 1: Subjects #2 and #3 will be cast in Jamaica.
-- Season 2: Opens up to candidates across Jamaica and the wider Caribbean.
-- Season 3 and beyond: Continues to expand to subjects across the Caribbean, and over time, to the broader diaspora and global founders whose stories align with Backlot’s mission.
+- Season 2: Opens up to candidates across the wider Caribbean.
+- Season 3 and beyond: Continues to expand to subjects across the Caribbean and over time to the broader diaspora and global founders whose stories align with Backlot’s mission.
 
 ## Selection Flow
 
