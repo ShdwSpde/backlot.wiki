@@ -17,7 +17,7 @@ BACKLOT exists to stop stories like hers from quietly dying in a deck.
 
 In Experiment 1, BACKLOT:
 
-- Treats Subject #1 (The Complex founder) as the first full “season” of the onchain docu‑series.
+- Treats Subject #1 (The Complex founder) as the first chapter in “season 1” of the onchain docu‑series.
 - Commits to supporting at least **three meaningful milestones** that move The Complex closer to reality (for example: helping her throw her first MVP event, key design or planning work, operational equipment, helping secure a temporary workspace or program pilot, etc). 
 We can start with #1: a Small, #2: a Medium & 3: a Large Milestone to support.
 - Documents the milestones and their outcomes in public with receipts and story captured on‑chain.
