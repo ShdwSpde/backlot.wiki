@@ -35,11 +35,11 @@ We’re specifically looking for:
 - People who can talk about their work in a way that regular viewers can follow and care about.
 - People who aren’t trying to play a “character,” just turning the volume up on who they already are.
 
-## Season 1 Geography
+## Season Geography
 
 - Season 1: Subjects #2 and #3 will be cast in Jamaica.
-- Season 2: May still focus on Jamaica with a wider net of industries and stories.
-- Season 3 and beyond: We plan to expand to other Caribbean islands first, then outward to the broader diaspora and global founders whose stories align with Backlot’s mission.
+- Season 2: Opens up to candidates across Jamaica and the wider Caribbean.
+- Season 3 and beyond: Continues to expand to subjects across the Caribbean, and over time, to the broader diaspora and global founders whose stories align with Backlot’s mission.
 
 ## Selection Flow
 
