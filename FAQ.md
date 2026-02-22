@@ -1,4 +1,4 @@
-## FAQ
+Frequently asked questions.
 
 ### Is this an investment?
 
