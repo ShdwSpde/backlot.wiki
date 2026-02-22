@@ -14,7 +14,7 @@ Examples include: helping to cast each season, voting in Community Intervention 
 
 ### Do founders give up equity?
 
-By default, being featured on Backlot and receiving milestone-based support does not require founders to give up equity. 
+By default, being featured on Backlot and receiving milestone-based support does NOT require founders to give up equity. 
  
 If any separate investment or commercial arrangement is ever proposed, it would be handled transparently and outside the core show format.
 
