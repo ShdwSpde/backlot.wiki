@@ -3,8 +3,8 @@
 Experiment 1 takes BACKLOT from “watching” to **backing**.
 Experiment 1 is where BACKLOT goes from “idea for a show” to actually backing real people on camera. The plan is to start Season 1 with **three subjects** in Jamaica:
 
-- **Subject #1:**one of our devs and founder behind The Complex (the original inspiration for BACKLOT).
-- **Subject #2: & Subject #3** – ambitious founders/creatives currently being cast through our public submission process.
+- **Subject #1** – one of our devs and founder behind The Complex (the original inspiration for BACKLOT).
+- **Subject #2 & Subject #3** – ambitious founders/creatives currently being cast through our public submission process.
 
 Because we don’t have full backing yet, this experiment is designed so that **the moment funding lands, we can begin**: filming, funding, and following all three stories in parallel.
 
