@@ -28,7 +28,7 @@ n Experiment 1, once we have enough backing to start, BACKLOT will:
 - Fund those milestones step by step as resources allow, instead of promising everything upfront.
 - Document each funded step in public, with receipts and story captured on‑chain and through live/edited content, so anyone can see exactly what changed in each subject’s life and project.
 
-The goal is to show, in 3 different lives at once, what happens when a community decides not just to watch big ideas, but to help push them from “idea” to “actually started.”
+The goal is to show in 3 different lives at once, what happens when a community decides not just to watch big ideas but to help push them from “idea” to “actually started.”
 
 
 ### Community role
