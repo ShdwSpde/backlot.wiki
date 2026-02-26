@@ -46,11 +46,11 @@ Use this section in the wiki as a hub for everything related to Subject 1 and Th
 - Official site:
 www.Thecomplexja.com
 
-- X / Twitter: `[The Complex](https://x.com/thecomplexja)`
-- X / Twitter: `[Subject 1 on X](https://x.com/bougiebratprod)`
-- Instagram: `[The Complex on Instagram](https://instagram.com/thebougiebrat)`
-- Instagram: `[Subject 1 on Instagram](https://instagram.com/thebougiebrat)`
-- LinkedIn: `[Founder LinkedIn](https://www.linkedin.com/in/kimberly-rhoden)`
+- The Complex Twitter: `(https://x.com/thecomplexja)`
+- Subject 1 on Twitter: `(https://x.com/bougiebratprod)`
+- The Complex on Instagram: `(https://instagram.com/thebougiebrat)`
+- Subject 1 on Instagram: `(https://instagram.com/thebougiebrat)`
+- Founder LinkedIn: `(https://www.linkedin.com/in/kimberly-rhoden)`
 
 
 - Press / features:
