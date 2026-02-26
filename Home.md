@@ -23,7 +23,7 @@ BACKLOT is organized into numbered **Experiments**, each testing a different way
 - $BACKLOT Token Link: `(https://pump.fun/coin/DSL6XbjPfhXjD9YYhzxo5Dv2VRt7VSeXRkTefEu5pump)`
 - BACKLOT Twitter(x): `(https://x.com/Backlot876)`
 - Website: `(https://www.backlotsocial.xyz)`
-- LinkTree: `(https://www.t.co/GQV99viVRJ)`
+- LinkTree: `(https://linktr.ee/backlot876)`
 
 
 
