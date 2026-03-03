@@ -12,7 +12,7 @@ The pilot season focuses on:
 
 We will share clips and previews publicly; full pilot episodes and the Casting Special are unlocked by the Pilot Season Pass.
 
-### ### What the Pilot Season Pass gives you
+### What the Pilot Season Pass gives you
 
 When you hold a minimum amount of $BACKLOT ($50 USD) during the pilot phase you can mint a Pilot Season Pass NFT that:
 
