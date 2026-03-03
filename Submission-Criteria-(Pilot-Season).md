@@ -1,4 +1,4 @@
-# Backlot Season 1: Submission Criteria
+# Backlot Pilot: Submission Criteria
 
 Backlot is an onchain reality series following real founders as they build in public. We’re looking for people who are building something real and are willing to be open, vulnerable and present on camera.
 
