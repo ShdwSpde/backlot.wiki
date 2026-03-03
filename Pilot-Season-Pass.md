@@ -12,7 +12,7 @@ We will share clips and previews publicly; full pilot episodes and the Casting S
 
 ### What the Pilot Season Pass gives you
 
-When you hold a minimum amount of $BACKLOT ($50 USD) during the pilot phase you can mint a Pilot Season Pass NFT that:
+When you hold a minimum amount of $BACKLOT ($50 USD early price) during the pilot phase you can mint a Pilot Season Pass NFT that:
 
 - Helps pay for casting, scouting, crew, security and early filming for the pilot.  
 - Unlocks all pilot episodes and the Casting Special once they are released.  
