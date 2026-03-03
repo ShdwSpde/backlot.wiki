@@ -26,7 +26,7 @@ Backlot is gamified community-funded project. We start filming the pilot casting
 - When $BACKLOT reaches a 250,000 USD market cap, we treat that as the green light that there are enough supporters to fund cameras, crew, transport, locations, and basic expenses for the casting process.  
 - Hitting this milestone means we begin recording the pilot casting within 7 days, documenting scouting, interviews and early quests that will be included in the Pilot Season Pass.
 
-For Pilot Season Pass holders, 250,000 market cap is the public signal: the community is big enough, the budget is there, and cameras are about to roll.
+For Pilot Season Pass holders “250,000 market cap” is the public signal: that the community is big enough, the budget is there and cameras are about to roll.
 
 ### How it works on-chain
 
