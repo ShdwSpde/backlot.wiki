@@ -1,10 +1,10 @@
 # Challenges and Quests
 
-Backlot uses challenges and quests to turn each founder’s season into a game that actually helps their project move forward, instead of pulling them away from real work.
+Backlot uses challenges and quests to turn each founder’s season into a game that actually helps their project move forward instead of pulling them away from real work.
 
 ## What Challenges Are
 
-Challenges are light repeatable missions that keep founders shipping, learning, and talking to people.
+Challenges are light repeatable missions that keep founders shipping, learning, and making progress.
 
 ### Examples of Challenges
 
