@@ -2,8 +2,6 @@ Pilot Season Pass
 
 The Pilot Season Pass is the first Backlot access pass. It funds the pilot season by starting off with on-the-ground casting for the pilot. The season pass becomes your ticket to watch the full pilot once it drops. It is issued as an NFT and unlocked by holding $BACKLOT.
 
-What the pilot includes
-
 The pilot season focuses on:
 
 - On-the-ground casting: scouting, interviews, and selecting who makes it into the show.  
