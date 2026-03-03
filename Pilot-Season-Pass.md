@@ -35,7 +35,7 @@ Pilot Season Pass access is token-gated using NFTs.
 1. You buy and hold $BACKLOT.  
 2. Once you meet the minimum Pilot Season Pass requirement, you can mint a Pilot Season Pass NFT.  
 3. The $BACKLOT used goes into the project treasury, which funds casting and early filming.  
-4. When you visit the pilot section of the site, the platform checks your wallet for a valid Pilot Season Pass NFT and unlocks the pilot content.
+4. When you visit the episode section of the site the platform checks your wallet for a valid Pilot Season Pass NFT and unlocks the pilot content.
 
 The pilot videos stay protected behind the platform’s infrastructure; only Pilot Season Pass holders can stream them.
 
@@ -44,6 +44,6 @@ The pilot videos stay protected behind the platform’s infrastructure; only Pil
 The Pilot Season Pass is the prequel to the main Season Pass:
 
 - Pilot Season Pass holders get the earliest and most transparent view of how Backlot is made.  
-- When Season One launches, Pilot Season Pass holders receive priority for Early Season Pass access and may receive additional perks decided by the community.  
+- When Season One launches Pilot Season Pass holders receive priority for Early Season Pass access and may receive additional perks decided by the community.  
 - The results and lessons from the pilot directly shape the next season’s format, challenges, and rewards.
 
