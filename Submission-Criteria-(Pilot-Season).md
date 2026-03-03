@@ -7,7 +7,7 @@ For the pilot season we are casting Subject #2 and Subject #3 from Jamaica. Futu
 ## Who We’re Looking For
 
 - Founders or core creatives actively working on a real project (startup, product, or creative venture).
-- Based in Jamaica for Season 1 (Caribbean + international in later seasons).
+- Based in Jamaica for Pilot (Caribbean + international in later seasons).
 - Comfortable being filmed regularly and sharing both wins and challenges.
 - Willing to commit to at least 6+ months of having a production crew and/or cameras documenting your journey, including regular check-ins, behind-the-scenes moments, and key milestone days.
 - Able to commit time for filming, check-ins and milestone updates during the season.
