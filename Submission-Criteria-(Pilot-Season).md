@@ -37,7 +37,7 @@ We’re specifically looking for:
 
 ## Season Geography
 
-- Pilot Season: Subjects #2 and #3 will be cast in Jamaica.
+- Pilot Season: Subjects #2 - #4 will be cast in Jamaica.
 - Season 1: Opens up to candidates across the wider Caribbean.
 - Season 2: and beyond: Continues to expand to subjects across the Caribbean and over time to the broader diaspora and global founders whose stories align with Backlot’s mission.
 
