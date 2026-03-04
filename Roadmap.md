@@ -1,20 +1,21 @@
 Backlot Roadmap
 _This is a living document. All items are forward-looking plans that may change as we build in public, listen to the community, and respond to reality. Nothing here is a guarantee of financial returns or future results._
 
-Phase 0 — Build & Bootstrap (In Progress)
+### Phase 0 — Build & Bootstrap (In Progress)
+
 The foundation. Proving the concept works before asking anyone to bet on it.
-	∙	✅ Launch Backlot platform and landing page
-	∙	✅ Experiment #0: 24/7 living art stream from Jamaica with $BACKLOT holder missions
-	∙	✅ Live Ship Log so anyone can track builds, fixes, and updates in real time
-	∙	✅ Core Solana integrations live (wallet connect, swaps, token gating)
-	∙	✅ Wiki live with full project documentation: season mechanics, experiments, subjects, roadmap, FAQ, and submission criteria
-	∙	✅ Submitted to Solana hackathon and Pump.fun hackathon as an early proof of concept
-	∙	🔄 Actively submitting to other relevant hackathons and prize-based competitions to grow visibility, credibility, and resources
-	∙	🔄 Pilot Season Pass NFT — design, mint, and list on Exchange.art
-	∙	🔄 Open casting for Subjects #2, #3, and #4
-	∙	🔄 Sponsor and partnership outreach begins
-	∙	🔄 Refining game mechanics and season structure based on community feedback and early experiment learnings
-	∙	🔄 Beginning exploration of multichain compatibility. The goal is for Backlot to be a project multiple ecosystems can interact with not just Solana even though it was built on it.
+* ✅ Launch Backlot platform and landing page
+* ✅ Experiment #0: 24/7 living art stream from Jamaica with $BACKLOT holder missions
+* ✅ Live Ship Log so anyone can track builds, fixes, and updates in real time
+* ✅ Core Solana integrations live (wallet connect, swaps, token gating)
+* ✅ Wiki live with full project documentation: season mechanics, experiments, subjects, roadmap, FAQ, and submission criteria
+✅ Submitted to Solana hackathon and Pump.fun hackathon as an early proof of concept
+* 🔄 Actively submitting to other relevant hackathons and prize-based competitions to grow visibility, credibility, and resources
+* 🔄 Pilot Season Pass NFT: design, mint, and list on Exchange.art
+* 🔄 Open casting for Subjects #2, #3, and #4
+* 🔄 Sponsor and partnership outreach begins
+* 🔄 Refining game mechanics and season structure based on community feedback and early experiment learnings
+* 🔄 Beginning exploration of multi-chain compatibility. The goal is for Backlot to be a project multiple ecosystems can interact with not just Solana even though it was built on it.
 
 
 ### Phase 1 — Pilot Season Begins (Upcoming)
