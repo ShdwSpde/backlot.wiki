@@ -9,6 +9,7 @@ The foundation. Proving the concept works before asking anyone to bet on it.
 * ✅ Live Ship Log so anyone can track builds, fixes, and updates in real time
 * ✅ Core Solana integrations live (wallet connect, swaps, token gating)
 * ✅ Wiki live with full project documentation: season mechanics, experiments, subjects, roadmap, FAQ, and submission criteria
+
 * ✅ Submitted to Solana hackathon and Pump.fun hackathon as an early proof of concept
 * 🔄 Actively submitting to other relevant hackathons and prize-based competitions to grow visibility, credibility, and resources
 * 🔄 Pilot Season Pass NFT: design, mint, and list on Exchange.art
