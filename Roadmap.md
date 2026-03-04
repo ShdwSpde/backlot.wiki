@@ -1,4 +1,5 @@
-Backlot Roadmap
+Backlot: The Social Experiment Roadmap
+
 _This is a living document. All items are forward-looking plans that may change as we build in public, listen to the community, and respond to reality. Nothing here is a guarantee of financial returns or future results._
 
 ### Phase 0 — Build & Bootstrap (In Progress)
