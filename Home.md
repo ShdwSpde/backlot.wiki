@@ -36,7 +36,7 @@ Four founders. Four stories. All filmed, funded, and documented onchain across a
 
 ### Official Links
 
-* 🌐 Website — backlotsocial.xyz
+* 🌐 Website — https://www.backlotsocial.xyz
 * 🐦 Twitter/X — x.com/Backlot876
 * 💬 Telegram — t.me/+Kxu0L6zKjY5kZjcx
 * 🔗 Linktree — linktr.ee/backlot876
