@@ -21,39 +21,42 @@ The foundation. Proving the concept works before asking anyone to bet on it.
 ### Phase 1 — Pilot Season Begins (Upcoming)
 
 The $250K market cap trigger. Cameras roll within 7 days of hitting this milestone but the groundwork starts now.
+
 Pre-Launch Checklist
-	∙	Pilot Season Pass mint live and holders onboarded
-	∙	Subjects #2, #3, and #4 cast, shortlisted, and community vote completed
-	∙	Milestone ladders defined, agreed, and published onchain for all four subjects
-	∙	Founder agreements and contracts signed before filming begins
-	∙	Participation stipends and bonus structure confirmed and funded in treasury
-	∙	Production crew, locations, and filming schedule locked in
-	∙	Platform stress-tested and fully ready for token-gated episode delivery
-	∙	Community Intervention windows scheduled and mechanics confirmed
-	∙	Governance and voting infrastructure tested before first live vote
-	∙	Community size and holder base at a healthy baseline ahead of launch
-	∙	Sponsor deals closed or in active pipeline before cameras roll
-	∙	Press and media coverage secured to amplify the pilot launch
+* Pilot Season Pass mint live and holders onboarded
+* Subjects #2, #3, and #4 cast, shortlisted, and community vote completed
+* Milestone ladders defined, agreed, and published onchain for all four subjects
+* Founder agreements and contracts signed before filming begins
+* Participation stipends and bonus structure confirmed and funded in treasury
+* Production crew, locations, security and filming schedule locked in
+* Platform stress-tested and fully ready for token-gated episode delivery
+* Community Intervention windows scheduled and mechanics confirmed
+* Governance and voting infrastructure tested before first live vote
+* Community size and holder base at a healthy baseline ahead of launch
+* Sponsor deals closed or in active pipeline before cameras roll
+* Press and media coverage secured to amplify the pilot launch
 
 ### Phase 1 Launch
 
-	∙	$BACKLOT reaches $250K MC → filming begins in Jamaica within 7 days
-	∙	Experiment #1 launches: four subjects, four stories, all documented onchain
-	∙	Subject profiles go live: bios, milestones, missions, and clips
-	∙	Token-gated episodes, VODs, and behind the scenes content for Pass holders
-	∙	Casting Special episode drops for Pilot Season Pass holders
-	∙	Onchain voting opens for Community Intervention moments
-	∙	Milestone funding tranches begin flowing to subjects onchain
+* $BACKLOT reaches 250K MC → filming begins in Jamaica within 7 days
+* Experiment #1 launches: four subjects, four stories, all documented onchain
+* Subject profiles go live: bios, milestones, missions, and clips
+* Token-gated episodes, VODs, and behind the scenes content for Pass holders
+* Casting Special episode drops for Pilot Season Pass holders
+* Onchain voting opens for Community Intervention moments
+* Milestone funding tranches begin flowing to subjects onchain
 
 ### Phase 2: Platform & Community Expansion (Next)
+
 Proving the model works at scale and opening it up.
-	∙	Full pilot season documented and released onchain
-	∙	Season One casting opens across Jamaica and the wider Caribbean
-	∙	New experiment formats introduced: artists, builders, community missions
-	∙	Exploring Streaming expansion opportunities 
-	∙	Smoother onboarding for non-crypto audiences: wallet guides, explainers, fiat on-ramps
-	∙	IRL events, screenings, and milestone watch parties for Pass holders
-	∙	Sponsor and brand integrations woven into the show format
+
+* Full pilot season documented and released onchain
+* Season One casting opens across Jamaica and the wider Caribbean
+* New experiment formats introduced: artists, builders, community missions
+* Exploring Streaming expansion opportunities 
+* Smoother onboarding for non-crypto audiences: wallet guides, explainers, fiat on-ramps
+* IRL events, screenings, and milestone watch parties for Pass holders
+* Sponsor and brand integrations woven into the show format
 
 ### Phase 3: Flywheel & Long-Term Ecosystem (Future)
 
