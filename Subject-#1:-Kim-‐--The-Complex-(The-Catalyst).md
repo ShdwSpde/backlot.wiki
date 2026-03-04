@@ -24,7 +24,7 @@ Key goals:
 ### Why Subject 1 matters to BACKLOT
 
 Her story is the reason BACKLOT exists.
-The Complex has gone viral multiple times and attracted interest from major brands and communities, but like many underrepresented founders, she has struggled to secure the first serious capital needed to move from pitch deck to ground‑breaking.
+The Complex has gone viral multiple times and attracted interest from major brands and communities but like many underrepresented founders she has struggled to secure the first serious capital needed to move from pitch deck to ground breaking.
 
 BACKLOT was created to:
 - Stop visions like hers from dying quietly in a deck.
@@ -40,23 +40,23 @@ BACKLOT was created to:
 ### Role in the pilot season
 
 In the pilot season, Kim appears as a founder subject.
-•	Building Backlot and The Complex in public over the course of the season.
-•	Showing what it looks like to juggle a big long term vision with real world constraints, funding experiments, and community expectations.
-•	Being transparent about the ups, downs, and trade‑offs of trying to build infrastructure for Caribbean creatives.
+- Building Backlot and The Complex in public over the course of the season.
+- Showing what it looks like to juggle a big long term vision with real world constraints, funding experiments, and community expectations.
+- Being transparent about the ups, downs, and trade‑offs of trying to build infrastructure for Caribbean creatives.
 
 ### How Kim’s gameplay is different
 
-•	Same baseline structure as other founders (flat fee plus milestone‑based bonuses).
-•	Hard mode: once the cast, base payments, and schedule are locked, the community has more influence over Kim’s challenges and quests than over anyone else’s.
-•	Designed to keep things fair for all participants while also showing a different type of startup being built hands‑on by a founder trying to do things outside of the box.
-•	The experiment is designed as a possible funding tool for “cracked” founders who are willing to be different and let the community into their process.
+- Same baseline structure as other founders (flat fee plus milestone‑based bonuses).
+- Hard mode: once the cast, base payments, and schedule are locked, the community has more influence over Kim’s challenges and quests than over anyone else’s.
+- Designed to keep things fair for all participants while also showing a different type of startup being built hands‑on by a founder trying to do things outside of the box.
+- The experiment is designed as a possible funding tool for “cracked” founders who are willing to be different and let the community into their process.
 
 ### Why Kim is in the cast
 
-•	She is the inspiration behind the whole concept and the starting point of the story, so people get to see how the original storyline plays out on screen.
-•	Kim is also there as a catalyst for the experiment itself. Her story, risks, and willingness to bring the founders together , be the first to help kick things off, attract attention and resources, and create momentum that other founders can plug into, without the show revolving only around her.
-•	To prove the format at a deeper level by showing that it is not just something being done to other founders but an actual community run social experiment and something one of the creators is willing to fully submit to as well.
-•	To give the community a high‑leverage way to direct some of the most ambitious quests at the person who started the experiment.
+- She is the inspiration behind the whole concept and the starting point of the story, so people get to see how the original storyline plays out on screen.
+- Kim is also there as a catalyst for the experiment itself. Her story, risks, and willingness to bring the founders together , be the first to help kick things off, attract attention and resources, and create momentum that other founders can plug into, without the show revolving only around her.
+- To prove the format at a deeper level by showing that it is not just something being done to other founders but an actual community run social experiment and something one of the creators is willing to fully submit to as well.
+- To give the community a high‑leverage way to direct some of the most ambitious quests at the person who started the experiment.
 
 ### Links and references
 
