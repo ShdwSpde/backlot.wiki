@@ -49,11 +49,11 @@ In the pilot season, Kim appears as a founder subject.
 - Same baseline structure as other founders (flat fee plus milestone‑based bonuses).
 - Hard mode: once the cast, base payments, and schedule are locked, the community has more influence over Kim’s challenges and quests than over anyone else’s.
 - Designed to keep things fair for all participants while also showing a different type of startup being built hands‑on by a founder trying to do things outside of the box.
-- The experiment is designed as a possible funding tool for “cracked” founders who are willing to be different and let the community into their process.
+
 
 ### Why Kim is in the cast
 
-- She is the inspiration behind the whole concept and the starting point of the story, so people get to see how the original storyline plays out on screen.
+- She is the inspiration behind the whole concept and the starting point of the story, so people get to see how the original storyline plays out on screen as the experiment was designed as a possible funding tool for “cracked” founders who are willing to be different and let the community into their process. 
 - Kim is also there as a catalyst for the experiment itself. Her story, risks, and willingness to bring the founders together , be the first to help kick things off, attract attention and resources, and create momentum that other founders can plug into, without the show revolving only around her.
 - To prove the format at a deeper level by showing that it is not just something being done to other founders but an actual community run social experiment and something one of the creators is willing to fully submit to as well.
 - To give the community a high‑leverage way to direct some of the most ambitious quests at the person who started the experiment.
