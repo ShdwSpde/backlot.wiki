@@ -24,7 +24,7 @@ The foundation. Proving the concept works before asking anyone to bet on it.
 
 The $250K market cap trigger. Cameras roll for the casting arc within 7 days of hitting this milestone but the groundwork starts now.
 
-Pre-Launch Checklist
+**Pre-Launch Checklist**
 * Pilot Season Pass mint live and holders onboarded
 * Subjects #2, #3, and #4 cast, shortlisted, and community vote completed
 * Milestone ladders defined, agreed, and published onchain for all four subjects
@@ -48,6 +48,7 @@ Pre-Launch Checklist
 * Onchain voting opens for Community Intervention moments
 * Milestone funding tranches begin flowing to subjects onchain
 
+
 ### Phase 2: Platform & Community Expansion (Next)
 
 Proving the model works at scale and opening it up.
@@ -60,6 +61,7 @@ Proving the model works at scale and opening it up.
 * IRL events, screenings, and milestone watch parties for Pass holders
 * Sponsor and brand integrations woven into the show format
 
+
 ### Phase 3: Flywheel & Long-Term Ecosystem (Future)
 
 Where community ownership and story meet a more sustainable infrastructure.
@@ -71,6 +73,7 @@ Where community ownership and story meet a more sustainable infrastructure.
 * Backlot IP and original stories developed from on-chain content
 * Explore The Complex as a physical production home for Backlot seasons
 * International expansion: Caribbean diaspora, global founders whose stories align with the mission
+
 
 
 ### A note on $BACKLOT
