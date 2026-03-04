@@ -9,7 +9,7 @@ The foundation. Proving the concept works before asking anyone to bet on it.
 * ✅ Live Ship Log so anyone can track builds, fixes, and updates in real time
 * ✅ Core Solana integrations live (wallet connect, swaps, token gating)
 * ✅ Wiki live with full project documentation: season mechanics, experiments, subjects, roadmap, FAQ, and submission criteria
-✅ Submitted to Solana hackathon and Pump.fun hackathon as an early proof of concept
+* ✅ Submitted to Solana hackathon and Pump.fun hackathon as an early proof of concept
 * 🔄 Actively submitting to other relevant hackathons and prize-based competitions to grow visibility, credibility, and resources
 * 🔄 Pilot Season Pass NFT: design, mint, and list on Exchange.art
 * 🔄 Open casting for Subjects #2, #3, and #4
@@ -20,7 +20,7 @@ The foundation. Proving the concept works before asking anyone to bet on it.
 
 ### Phase 1 — Pilot Season Begins (Upcoming)
 
-The $250K market cap trigger. Cameras roll within 7 days of hitting this milestone but the groundwork starts now.
+The $250K market cap trigger. Cameras roll for the casting arc within 7 days of hitting this milestone but the groundwork starts now.
 
 Pre-Launch Checklist
 * Pilot Season Pass mint live and holders onboarded
@@ -60,14 +60,15 @@ Proving the model works at scale and opening it up.
 
 ### Phase 3: Flywheel & Long-Term Ecosystem (Future)
 
-Where community ownership and story meet sustainable infrastructure.
-	∙	Platform revenue used to buy back $BACKLOT from the market over time
-	∙	Community airdrop for early supporters and active season participants
-	∙	Deeper token utility: voting on subjects, experiment formats, and funding priorities
-	∙	Season Pass ecosystem expands with new tiers and perks each season
-	∙	Backlot IP and original stories developed from onchain content
-	∙	Explore The Complex as a physical production home for Backlot seasons
-	∙	International expansion: Caribbean diaspora, global founders whose stories align with the mission
+Where community ownership and story meet a more sustainable infrastructure.
+
+* Platform revenue used to buy back $BACKLOT from the market over time
+* Community airdrop for early supporters and active season participants
+* Deeper token utility: voting on subjects, experiment formats, and funding priorities
+* Season Pass ecosystem expands with new tiers and perks each season
+* Backlot IP and original stories developed from on-chain content
+* Explore The Complex as a physical production home for Backlot seasons
+* International expansion: Caribbean diaspora, global founders whose stories align with the mission
 
 
 ### A note on $BACKLOT
