@@ -37,9 +37,9 @@ Four founders. Four stories. All filmed, funded, and documented onchain across a
 ### Official Links
 
 * 🌐 Website — https://www.backlotsocial.xyz
-* 🐦 Twitter/X — x.com/Backlot876
-* 💬 Telegram — t.me/+Kxu0L6zKjY5kZjcx
-* 🔗 Linktree — linktr.ee/backlot876
-* 🪙 $BACKLOT Token — pump.fun
+* 🐦 Twitter/X — https://x.com/backlot876
+* 💬 Telegram — https://t.me/+Kxu0L6zKjY5kZjcx
+* 🔗 Linktree — https://linktr.ee/backlot876
+* 🪙 $BACKLOT Token — pump.fun/coin/DSL6XbjPfhXjD9YYhzxo5Dv2VRt7VSeXRkTefEu5pump
 
 _$BACKLOT is not equity and does not promise returns. Backlot is an experimental project and all plans are subject to change as we build in public._
