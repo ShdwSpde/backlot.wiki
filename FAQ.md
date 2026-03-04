@@ -20,7 +20,7 @@ If any separate investment or commercial arrangement is ever proposed, it would 
 
 ### How much filming is involved?
 
-Ideally, founders commit to around 12 months of documentation so we can actually see the impact of the experiment over time. 
+Ideally founders commit to around 12 months of documentation so we can actually see the impact of the experiment over time. 
  
 That can include regular check-ins, behind-the-scenes moments, milestone days, and a mix of IRL production and self-shot footage, depending on location and resources.
 
@@ -38,8 +38,7 @@ The core team reviews for fit, feasibility, safety, and story potential, then a 
 
 ### How much money can founders realistically receive?
 
-Support is structured around small, medium, and large milestones defined before the season.
-Each season will publish the rough range of what’s available per founder and how much is tied to base funding vs. Community Intervention or other bonuses, so expectations stay grounded.
+Support is structured around a one time participation stipend at the start of the season. Through the season upon completion of the small, medium, and large milestones (TBD for each founder before the season starts) will be eligible for a bonus award. Each season will publish the rough range of what’s available per founder and how much is tied to base funding vs. Community Intervention or other bonuses, so expectations stay grounded.
 
 ### What kind of stories are you looking for?
 
