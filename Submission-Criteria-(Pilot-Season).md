@@ -2,7 +2,7 @@
 
 Backlot is an onchain reality series following real founders as they build in public. We’re looking for people who are building something real and are willing to be open, vulnerable and present on camera.
 
-For the pilot season we are casting Subject #2 and Subject #3 from Jamaica. Future seasons will expand across the Caribbean and beyond.
+For the pilot season we are casting Subject #2 - Subject #4 from Jamaica. Future seasons will expand across the Caribbean and beyond.
 
 ## Who We’re Looking For
 
