@@ -8,7 +8,7 @@ $BACKLOT is the token that powers the Backlot ecosystem. It funds founder milest
 
 ### The Core Idea
 
-Backlot exists because too many talented founders — especially in underrepresented regions — have the vision, the drive, and the receipts, but can’t find the first serious backer willing to move them from deck to reality.
+Backlot exists because too many talented founders especially in underrepresented regions have the vision, the drive and the receipts but can’t find the first serious backer willing to move them from deck to reality.
 The model is simple: use a meme token and a community to do what traditional funding won’t. Fund real people. Film what happens. Document everything onchain. Repeat.
 
 * A meme token backs real founders and creative projects not just speculation or charts
@@ -19,11 +19,11 @@ The model is simple: use a meme token and a community to do what traditional fun
 
 Backlot runs as numbered Experiments. Each one testing a different way to fund and document builders in public.
 
-**Experiment #0 — 24/7 Living Art Stream (In progress)**
+**Experiment #0:  24/7 Living Art Stream (In progress)**
 The original proof of concept. Subject #1 Treams her real life from Jamaica 24/7 while $BACKLOT holders steered her day through missions and prompts. 20+ episodes. The experiment that bootstrapped the community and is proving if the format can work.
 
-**Experiment #1 — Pilot Season (In Progress)**
-Four founders. Four stories. All filmed, funded, and documented onchain across a full pilot season in Jamaica. Filming begins when $BACKLOT hits a $250K market cap — that’s the community trigger that rolls cameras within 7 days.
+**Experiment #1: Pilot Season (In Progress)**
+Four founders. Four stories. All filmed, funded, and documented onchain across a full pilot season in Jamaica. Filming begins when $BACKLOT hits a $250K market cap that’s the community trigger that rolls cameras for the casting arc within 7 days.
 
 ### Where to Go From Here
 
