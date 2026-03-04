@@ -15,7 +15,7 @@ $BACKLOT is used as a participation and coordination tool inside the Backlot uni
 
 By default, being featured on Backlot and receiving milestone-based support does NOT require founders to give up equity.
 
-If any separate investment or commercial arrangement is ever proposed, it would be handled transparently and outside the core show format.
+If any separate investment or commercial arrangement is ever proposed it would be handled transparently and outside the core show format.
 
 ### How much filming is involved?
 
@@ -53,7 +53,7 @@ The team works with founders on consent, red lines, and context so the final edi
 
 ### Is this a DAO or fully decentralized?
 
-Backlot uses some web3 tools (onchain receipts, token-gated participation, governance experiments), but it is not a fully decentralized DAO running everything on day one. Early seasons are intentionally more curated and experimental, with the option to decentralize more governance over time if it makes sense.
+Backlot uses some web3 tools (onchain receipts, token-gated participation, governance experiments) but it is not a fully decentralized DAO running everything on day one. Early seasons are intentionally more curated and experimental, with the option to decentralize more governance over time if it makes sense.
 
 ### What if the experiment doesn’t “work” or the show doesn’t get picked up?
 
